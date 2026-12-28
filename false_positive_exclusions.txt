@@ -12,10 +12,10 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerOne
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Kongregate
 LinkedIn
 Linktree
@@ -33,7 +33,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
