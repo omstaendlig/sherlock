@@ -4,15 +4,16 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Championat
 Chatujme.cz
+Codecademy
 Codolio
 Cracked Forum
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerOne
 Hashnode
 Hubski
 Instapaper
@@ -33,6 +34,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -47,3 +49,4 @@ interpals
 mercadolivre
 opennet
 social.tchncs.de
+xHamster
