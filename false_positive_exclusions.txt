@@ -4,12 +4,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-Blogger
-Carbonmade
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 Cracked Forum
 DMOJ
@@ -20,13 +16,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Kongregate
 LinkedIn
 Linktree
-LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
